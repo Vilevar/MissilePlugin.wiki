@@ -9,8 +9,4 @@ While the primary purpose of the plugin was to allow to play some games where pl
 - Firearms, grenades and smoke bombs, in addition to claymores and landmines, have been added for direct PvP ;
 - To fill the gap between the really high range of the new missiles and the relative close range of the infantry weapons, howitzers equipped with different shell types were added ;
 - A new game mode (Siege) has been developped, making the most of the new closer range weapons, and new ones are coming.
-
-
-
-
-https://www.minecraftmaps.com/index.php?option=com_jdownloads&view=download&id=47276:creepy-blackstone-castle&catid=19 
+And this project is still living !
