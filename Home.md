@@ -1,7 +1,7 @@
 Welcome to the MissilePlugin wiki !
 
 Here we explain everything you need to know to play with this Spigot-1.17.1 plugin.\
-Have a look at the [Quick start](https://github.com/Vilevar/MissilePlugin/wiki/Quick-start) page for the installation process (client and server side) and for your first steps with the plugin.
+Have a look at the [Quick start](Quick-start) page for the installation process (client and server side) and for your first steps with the plugin.
 
 While the primary purpose of the plugin was to allow to play some games where players had to send small unrealistic "ballistic" missiles to the other team's base, nowadays it does a lot more :
 - The ballistic missiles have become a lot more realistic, with an advanced and complicated game mechanics behind them, going from the trajectory of the missiles and the aiming mechanism to the explosions ;
