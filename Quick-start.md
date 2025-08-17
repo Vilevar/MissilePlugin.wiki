@@ -31,4 +31,4 @@ You will give yourself (almost) all the specific blocks and items added by the g
 > [!TIP]
 > Be sure to make room in your inventory after performing one click, as there is just too much items to contain all of them in your inventory.
 
-And with these two actions, you have access to all (non game-specific) items of the plugin ! You can now browse this wiki to discover how to use all these items.
+And with these two actions, you have access to all (non game-specific) items of the plugin ! You can now browse this wiki to discover how to use all these items. We recommend to follow the order of the pages, as they develop more and more complicated mechanics.
