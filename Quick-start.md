@@ -19,7 +19,7 @@
 
 # First step
 
-Once connected to the server launched with the plugin, you may enter `/pl` in order to see if the MissilePlugin loaded properly. If you get something like <img width="218" height="22" alt="image" src="https://github.com/user-attachments/assets/79aa0315-6b6c-4087-9bc8-47dfe1767ce3" /> everything (should) work fine, and you can perform your first interaction with the plugin 
+Once connected to the server launched with the plugin, you may enter `/pl` in order to see if the MissilePlugin loaded properly. If you get something like <img width="218" height="22" alt="image" src="https://github.com/user-attachments/assets/79aa0315-6b6c-4087-9bc8-47dfe1767ce3" /> everything (should) work fine, and you can perform your first interaction with the plugin.
 
 You will give yourself (almost) all the specific blocks and items added by the game. For this, you need to be in creative mode, clear your inventory and just have a book in your main hand. By
 - **right clicking** with the book, you will get
