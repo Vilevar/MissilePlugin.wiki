@@ -1,1 +1,0 @@
-The weapons are for closer range 
