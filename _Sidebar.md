@@ -1,6 +1,5 @@
 * [Home](https://github.com/Vilevar/MissilePlugin/wiki)
 * [Quick start](https://github.com/Vilevar/MissilePlugin/wiki/Quick-start)
-  * [First step](https://github.com/Vilevar/MissilePlugin/wiki/Quick-start#first-step)
 * [Antipersonnel and smoke bombs](https://github.com/Vilevar/MissilePlugin/wiki/Antipersonnel-and-smoke-bombs)
 * [Firearms](https://github.com/Vilevar/MissilePlugin/wiki/Firearms)
 * [Artillery](https://github.com/Vilevar/MissilePlugin/wiki/Artillery)
