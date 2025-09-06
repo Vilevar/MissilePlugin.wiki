@@ -1,1 +1,1 @@
-Blabla
+The plugin adds four firearms. 
