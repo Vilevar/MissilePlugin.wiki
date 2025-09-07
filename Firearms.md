@@ -4,8 +4,12 @@ The plugin adds four firearms : a pistol ([KB-485](#kb-485)), an automatic rifle
 - To shoot with a firearm, hold it in your main hand while it is (partially) loaded and **right click** ;
 - To enhance your precision, you can aim by **left clicking** while holding the firearm in your main hand ;
 - To unload the magazine of a firearm, hold it in your main hand and **sneak** three times quickly.
+
 You will find below the features of each firearm in addition to illustrations.
 
+If it happens that you are under the fire of an enemy, you may protect yourself with [bullet proof armors](#bullet-proof-armors) to reduce the damage you get. However, if you get shot by a highly damageable bullet (``damage > 20``, where the damage is before taking into account the protection given by your bullet proof armor), you will feel the impact with
+* blindness 2 for 3 seconds,
+* slow digging and slowness 2 for 5 seconds.
 
 # KB-485
 
@@ -95,4 +99,13 @@ You will find below the features of each firearm in addition to illustrations.
 * Sound volume : 2.0
 <p align="center"> TODO : Add illustrations </p>
 
+# Bullet proof armors
+
+An armor piece which has a lore ``Bulletproof`` as in the images below will reduce the damage of bullets. Each armor piece type diminishes the damages taken by a certain proportion, which adds up when wearing multiple armor pieces.
+<p align="center"> TODO : Add image </p>
+Here are the percentages each armor piece type diminish : 
+* Helmet : 10%
+* Chestplate : 13%
+* Leggings : 8%
+* Boots : 4%.
 
