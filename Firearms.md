@@ -103,7 +103,8 @@ If it happens that you are under the fire of an enemy, you may protect yourself 
 
 An armor piece which has a lore ``Bulletproof`` as in the images below will reduce the damage of bullets. Each armor piece type diminishes the damages taken by a certain proportion, which adds up when wearing multiple armor pieces.
 <p align="center"> TODO : Add image </p>
-Here are the percentages each armor piece type diminish : 
+Here are the percentages each armor piece type diminish :
+ 
 * Helmet : 10%
 * Chestplate : 13%
 * Leggings : 8%
